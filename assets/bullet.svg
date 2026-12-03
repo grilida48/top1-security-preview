@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="40" viewBox="0 0 176 40">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#6c4821"/>
+      <stop offset=".17" stop-color="#d4a756"/>
+      <stop offset=".31" stop-color="#f9e4a5"/>
+      <stop offset=".45" stop-color="#c99b4c"/>
+      <stop offset=".65" stop-color="#a17232"/>
+      <stop offset=".86" stop-color="#5e3d1c"/>
+      <stop offset="1" stop-color="#b0803d"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#714129"/>
+      <stop offset=".24" stop-color="#d98c59"/>
+      <stop offset=".38" stop-color="#f8c298"/>
+      <stop offset=".55" stop-color="#b9693d"/>
+      <stop offset=".83" stop-color="#673722"/>
+      <stop offset="1" stop-color="#9a5630"/>
+    </linearGradient>
+    <linearGradient id="neck" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#4f331d" stop-opacity=".05"/>
+      <stop offset=".7" stop-color="#4f331d" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#f8dea0" stop-opacity=".32"/>
+    </linearGradient>
+  </defs>
+  <path d="M124 12.5C145 12.5 163 14.6 175 20C163 25.4 145 27.5 124 27.5Z" fill="url(#copper)" stroke="#59311f" stroke-width=".7"/>
+  <path d="M13 5H96Q100 5 103 8L115 12H129V28H115L103 32Q100 35 96 35H13Z" fill="url(#brass)" stroke="#694821" stroke-width=".8"/>
+  <path d="M97 5Q100 5 103 8L115 12H129V28H115L103 32Q100 35 97 35Z" fill="url(#neck)"/>
+  <path d="M15 10H95M15 12H94" fill="none" stroke="#fff1bb" stroke-width=".7" opacity=".42"/>
+  <path d="M16 29H95" stroke="#422c18" stroke-width=".8" opacity=".38"/>
+  <path d="M114.5 12V28M126.5 12V28" stroke="#6c4829" stroke-width="1" opacity=".65"/>
+  <path d="M128.5 13V27" stroke="#f7d996" stroke-width=".8" opacity=".7"/>
+  <rect x="8" y="8" width="6" height="24" rx=".6" fill="url(#brass)"/>
+  <path d="M10 8V32M13 7V33" stroke="#432d19" stroke-width="1.5"/>
+  <rect x="2" y="4" width="7" height="32" rx="1" fill="url(#brass)" stroke="#735026" stroke-width=".8"/>
+  <path d="M3.5 8V31" stroke="#f7d994" stroke-width=".75" opacity=".45"/>
+  <path d="M133 15.5C146 15.5 157 16.4 165 18" fill="none" stroke="#ffdab5" stroke-width=".7" opacity=".58"/>
+</svg>

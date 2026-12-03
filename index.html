@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Физическая охрана зданий и сооружений в Ханты-Мансийске. Охранное предприятие «ТОП 1». Заявки на охрану и работа в охране.">
+  <meta name="theme-color" content="#191a1b">
+  <title>ТОП 1 | Физическая охрана в Ханты-Мансийске</title>
+  <link rel="icon" href="./assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./form.js" defer></script>
+  <script src="./motion.js" defer></script>
+  <script src="./reveal.js" defer></script>
+  <script src="./nav.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">К основному содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="ТОП 1, главная">
+        <img src="./assets/logo.png" alt="" width="621" height="747">
+        <span><strong>ТОП 1</strong><small>Твое охранное предприятие</small></span>
+      </a>
+      <a class="header-phone mobile-phone" href="tel:+79129033187"><span class="header-phone-number">+7 912 903-31-87</span><span class="header-phone-label">Позвонить</span></a>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden><span class="menu-toggle-label">Меню</span></button>
+      <nav class="header-nav" id="primary-navigation" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#company">О компании</a>
+        <a href="#documents">Документы</a>
+        <a href="#jobs">Вакансии</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone desktop-phone" href="tel:+79129033187">+7 912 903-31-87</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="hero-fact">В Ханты-Мансийске с 2012 года</p>
+          <h1 id="hero-title">Физическая охрана объектов</h1>
+          <p class="hero-description">Организуем посты охраны, пропускной режим и обход территории. График и обязанности согласуем с заказчиком</p>
+          <a class="hero-phone" href="tel:+79129033187">+7 912 903-31-87</a>
+        </div>
+        <div class="bullet-scene" aria-hidden="true">
+          <span class="bullet-flight"><span class="bullet"></span></span>
+        </div>
+        <div class="hero-media">
+          <figure class="hero-photo">
+            <img src="./assets/hero-suit.png" alt="" width="1536" height="1024" fetchpriority="high">
+          </figure>
+          <section class="request-panel" id="request" aria-labelledby="request-title" tabindex="-1">
+            <h2 id="request-title">Заявка на охрану</h2>
+            <form class="request-form" method="post" hidden>
+              <fieldset class="form-choice form-topic">
+                <legend>Тема обращения</legend>
+                <div class="form-segments">
+                  <label class="form-segment">
+                    <input type="radio" name="topic" value="security" checked>
+                    <span>Заказать охрану</span>
+                  </label>
+                  <label class="form-segment">
+                    <input type="radio" name="topic" value="job">
+                    <span>Работа в охране</span>
+                  </label>
+                </div>
+              </fieldset>
+              <div class="job-schedule-wrap" data-visible="false" aria-hidden="true" inert>
+                <div class="job-schedule-content">
+                  <fieldset class="form-choice job-schedule" disabled>
+                    <legend>График работы</legend>
+                    <div class="form-segments">
+                      <label class="form-segment">
+                        <input type="radio" name="schedule" value="" checked>
+                        <span>Обсудить при звонке</span>
+                      </label>
+                      <label class="form-segment">
+                        <input type="radio" name="schedule" value="shift">
+                        <span>Сменный график</span>
+                      </label>
+                      <label class="form-segment">
+                        <input type="radio" name="schedule" value="rotation">
+                        <span>Работа вахтой</span>
+                      </label>
+                    </div>
+                  </fieldset>
+                </div>
+              </div>
+              <div class="form-row">
+                <label>Имя <span class="required" aria-hidden="true">*</span>
+                  <input name="name" autocomplete="name" required minlength="2" maxlength="100">
+                </label>
+                <label>Телефон <span class="required" aria-hidden="true">*</span>
+                  <input name="phone" type="tel" autocomplete="tel" required maxlength="32" aria-describedby="phone-hint">
+                  <span class="field-hint" id="phone-hint">От 10 до 15 цифр</span>
+                </label>
+              </div>
+              <div class="form-optional-fields">
+                <label>Почта <span class="optional">необязательно</span>
+                  <input name="email" type="email" autocomplete="email" maxlength="254" pattern="[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+">
+                </label>
+                <label>Сообщение <span class="optional">необязательно</span>
+                  <textarea name="message" rows="2" maxlength="2000"></textarea>
+                </label>
+              </div>
+              <div hidden>
+                <label>Сайт<input name="website" tabindex="-1" autocomplete="off"></label>
+              </div>
+              <label class="consent">
+                <input name="consent" type="checkbox" required>
+                <span>Согласен, чтобы «ТОП 1» использовал мои данные для ответа на это обращение.</span>
+              </label>
+              <div class="form-actions">
+                <p>Демоверсия. Данные не отправляются.</p>
+                <button class="button" type="submit">Отправить заявку</button>
+                <p class="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+              </div>
+            </form>
+            <noscript><p>Чтобы оставить заявку, <a href="tel:+79129033187">позвоните нам</a>.</p></noscript>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="wrap services-inner">
+        <header class="services-head">
+          <h2 id="services-title">Охрана на объекте</h2>
+          <a class="text-action" href="#request" data-topic="security">Оставить заявку на охрану</a>
+        </header>
+        <dl class="service-list">
+          <div><dt>Пост охраны</dt><dd>Дежурство на входе или проходной объекта.</dd></div>
+          <div><dt>Пропускной режим</dt><dd>Проверка пропусков и контроль въезда транспорта.</dd></div>
+          <div><dt>Обход территории</dt><dd>Проверка территории по согласованному маршруту и графику.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="company section" id="company" aria-labelledby="company-title">
+      <div class="wrap company-inner">
+        <div class="company-copy">
+          <h2 id="company-title">О предприятии</h2>
+          <p>«ТОП 1» охраняет здания и сооружения. У нас есть опыт работы с предприятиями и государственными учреждениями.</p>
+          <dl class="director">
+            <div class="director-person"><dt>Генеральный директор</dt><dd>Павел Сергеевич Докшин</dd></div>
+            <div class="director-contact"><dt>Телефон компании</dt><dd><a href="tel:+79129033187">+7 912 903-31-87</a></dd></div>
+          </dl>
+        </div>
+        <figure class="company-photo">
+          <img src="./assets/guard-post.jpg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section class="company-documents section" id="documents" aria-labelledby="company-documents-title">
+      <div class="wrap">
+        <h2 id="company-documents-title">Документы компании</h2>
+        <p>Файлы доступны в полной версии сайта.</p>
+        <ul class="document-list" role="list">
+          <li class="document-item">
+            
+            <h3>Лицензия ООО ЧОО «ТОП 1»</h3>
+            
+          </li>
+          <li class="document-item">
+            
+            <h3>Свидетельство «ТОП 1»</h3>
+            
+          </li>
+          <li class="document-item">
+            
+            <h3>Устав «ТОП 1» от 01.09.26</h3>
+            
+          </li>
+          <li class="document-item">
+            
+            <h3>Карточка «ТОП 1» (Сбер)</h3>
+            
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="documents section" id="details" aria-labelledby="documents-title">
+      <div class="wrap documents-inner">
+        <div class="documents-intro">
+          <h2 id="documents-title">Реквизиты компании</h2>
+        </div>
+        <dl class="company-details">
+          <div class="details-name"><dt>Наименование</dt><dd>ООО Частная охранная организация «Твое охранное предприятие 1»</dd></div>
+          <div class="details-address"><dt>Юридический адрес</dt><dd>г. Ханты-Мансийск, ул. Боровая, д. 10</dd></div>
+          <div><dt>ИНН</dt><dd>8601047600</dd></div>
+          <div><dt>ОГРН</dt><dd>1128601003508</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="jobs" id="jobs" aria-labelledby="jobs-title">
+      <div class="wrap jobs-inner">
+        <div>
+          <h2 id="jobs-title">Ищем охранников</h2>
+          <p>Выберите график и оставьте номер, чтобы обсудить условия работы.</p>
+        </div>
+        <div class="job-options">
+          <a href="#request" data-topic="job" data-schedule="shift">
+            <strong>Сменный график</strong><span>Откликнуться</span>
+          </a>
+          <a href="#request" data-topic="job" data-schedule="rotation">
+            <strong>Работа вахтой</strong><span>Откликнуться</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contacts-inner">
+        <h2 id="contacts-title">Контакты</h2>
+        <a class="hero-phone" href="tel:+79129033187">+7 912 903-31-87</a>
+        <a class="contact-action" href="#request" data-topic="security">Перейти к заявке</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-legal">
+        <strong>ООО ЧОО «ТОП 1»</strong>
+        <span>ИНН 8601047600</span>
+        <span>ОГРН 1128601003508</span>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#services">Услуги</a>
+        <a href="#details">Реквизиты</a>
+        <a href="#jobs">Вакансии</a>
+      </nav>
+      <div class="footer-contact">
+        <a class="footer-phone" href="tel:+79129033187">+7 912 903-31-87</a>
+        <a href="#top">К началу страницы</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
